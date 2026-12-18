@@ -116,57 +116,6 @@ strong { color: var(--ink); font-weight: 600; }
   text-decoration: none !important;
 }
 
-/* ---------- Hero ---------- */
-#colorlib-hero {
-  background-color: var(--ink);
-  background-image: none;
-}
-#colorlib-hero,
-#colorlib-hero .flexslider,
-#colorlib-hero .flexslider .slides li,
-#colorlib-hero .js-fullheight {
-  height: 72vh !important;
-  min-height: 460px;
-}
-#colorlib-hero .flexslider .slides li { background-position: center 35%; }
-#colorlib-hero .flexslider .overlay {
-  position: absolute;
-  inset: 0;
-  opacity: 1;
-  background: linear-gradient(100deg, rgba(14, 26, 42, .78) 0%, rgba(14, 26, 42, .45) 45%, rgba(14, 26, 42, .05) 100%);
-}
-#colorlib-hero .flexslider .slider-text { display: flex; align-items: center; }
-#colorlib-hero .flexslider .slider-text > .slider-text-inner {
-  display: flex;
-  align-items: center;
-  padding-left: 1.5em;
-}
-#colorlib-hero .flexslider .slider-text > .slider-text-inner h1 {
-  color: #fff;
-  font-family: var(--serif);
-  font-size: 46px;
-  font-weight: 600;
-  line-height: 1.15;
-  letter-spacing: -.01em;
-  margin-bottom: 18px;
-}
-#colorlib-hero .flexslider .slider-text > .slider-text-inner h2 {
-  color: rgba(255, 255, 255, .88);
-  font-family: var(--sans);
-  font-size: 20px;
-  font-weight: 400;
-  letter-spacing: .01em;
-  padding-left: 14px;
-  border-left: 3px solid #f2b84b;
-}
-#colorlib-hero .footnote p {
-  color: rgba(255, 255, 255, .75);
-  font-size: 12px;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, .4);
-}
-#colorlib-hero .flex-control-paging li a { background: rgba(255, 255, 255, .5); box-shadow: none; }
-#colorlib-hero .flex-control-paging li a.flex-active { background: #fff; }
-
 /* ---------- Sections ---------- */
 .colorlib-experience, .colorlib-skills, .colorlib-education, .colorlib-blog,
 .colorlib-work, .colorlib-about, .colorlib-services, .colorlib-contact, .education {
@@ -331,12 +280,6 @@ strong { color: var(--ink); font-weight: 600; }
 @media screen and (max-width: 768px) {
   .colorlib-narrow-content { padding: 0 .5em; }
   .colorlib-heading { font-size: 26px; }
-  #colorlib-hero,
-  #colorlib-hero .flexslider,
-  #colorlib-hero .flexslider .slides li,
-  #colorlib-hero .js-fullheight { height: 60vh !important; min-height: 380px; }
-  #colorlib-hero .flexslider .slider-text > .slider-text-inner h1 { font-size: 32px; }
-  #colorlib-hero .flexslider .slider-text > .slider-text-inner h2 { font-size: 17px; }
   .timeline-centered .timeline-entry .timeline-entry-inner .timeline-label { padding: 1.1em 1.1em; }
   .timeline-centered .timeline-entry .timeline-entry-inner .timeline-label h2 { font-size: 18px; }
 }
@@ -357,9 +300,6 @@ strong { color: var(--ink); font-weight: 600; }
   letter-spacing: .02em;
 }
 
-/* Hero text block: fit the shorter hero */
-#colorlib-hero .flexslider .slider-text > .slider-text-inner { min-height: 0; height: 100% !important; }
-
 /* Award cards: drop the template's hexagon badge */
 .services .icon { display: none; }
 .services .desc h3 { text-transform: none; letter-spacing: 0; font-family: var(--serif); }
@@ -368,14 +308,6 @@ strong { color: var(--ink); font-weight: 600; }
 .progress-bar:after { display: none; }
 .progress-wrap .progress .progress-bar span { color: var(--muted) !important; }
 .progress-wrap { margin-bottom: 2em; }
-
-/* Remove flexslider's default bottom margin under the hero */
-#colorlib-hero .flexslider { margin: 0; border: 0; }
-
-/* Hero: no 10em gap below, text never stuck invisible if the slider callback misses */
-#colorlib-hero { margin-bottom: 0; }
-#colorlib-hero .flexslider .slider-text { min-height: 0; }
-#colorlib-hero .flexslider .flex-active-slide .slider-text { opacity: 1; }
 
 /* Small screens: show content immediately instead of fade-in on scroll */
 @media screen and (max-width: 768px) {
