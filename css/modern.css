@@ -333,3 +333,8 @@ strong { color: var(--ink); font-weight: 600; }
 .insights-list li a:hover { color: var(--accent); text-decoration: none !important; }
 .insights-list li a:hover:after { right: 0; }
 .insights-more a { font-size: 14px; font-weight: 600; letter-spacing: .04em; }
+
+/* Hero text: left-aligned on phones too (template centres it below 768px) */
+@media screen and (max-width: 768px) {
+  #colorlib-hero .flexslider .slider-text > .slider-text-inner { text-align: left; }
+}
